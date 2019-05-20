@@ -6,3 +6,6 @@ To initialise a node project:
 
 To install a project dependency and save it in package.json:  
 `node install express --save`
+
+Using the express-generator to scaffold an express app:  
+`npm install express-generator -g`
